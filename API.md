@@ -77,7 +77,7 @@ Send:
 ```json
 {
   "cmd": "terminate/kill/suspend/resume",
-  "args": ["pid (as number)"]
+  "args": ["pid (as string)"]
 }
 ```
 Receive:
